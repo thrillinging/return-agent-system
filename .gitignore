@@ -1,0 +1,29 @@
+# Backend
+backend/target/
+backend/*.jar
+backend/.idea/
+backend/*.iml
+backend/.vscode/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.DS_Store
+frontend/local.properties
+frontend/.classpath
+frontend/.c9/
+frontend/*.launch
+frontend/.settings/
+frontend/*.sublime-workspace
+
+# IDE
+.idea/
+*.iml
+*.suo
+*.iws
+*~
+.DS_Store
+
+# OS
+.DS_Store
+Thumbs.db
